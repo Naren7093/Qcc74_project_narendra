@@ -1,0 +1,11 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:363:13:qcc74x_sdio2_isr	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:464:13:qcc74x_sdio2_reset_isr	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:34:5:qcc74x_sdio2_init	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:87:5:qcc74x_sdio2_deinit	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:100:5:qcc74x_sdio2_trig_host_int	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:232:5:qcc74x_sdio2_dnld_port_pop	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:252:5:qcc74x_sdio2_upld_port_pop	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:272:5:qcc74x_sdio2_feature_control	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:110:5:qcc74x_sdio2_dnld_port_push	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:155:5:qcc74x_sdio2_upld_port_push	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sdio2.c:355:5:qcc74x_sdio2_irq_attach	0	static

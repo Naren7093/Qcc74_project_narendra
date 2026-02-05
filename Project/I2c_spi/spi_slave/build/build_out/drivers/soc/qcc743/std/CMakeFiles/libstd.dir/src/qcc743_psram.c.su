@@ -1,0 +1,13 @@
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:105:13:PSram_Ctrl_Request	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:133:13:PSram_Ctrl_Release	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:62:6:PSram_Ctrl_Init	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:154:17:PSram_Ctrl_Winbond_Read_Reg	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:203:17:PSram_Ctrl_Winbond_Write_Reg	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:278:17:PSram_Ctrl_ApMem_Read_Reg	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:327:17:PSram_Ctrl_ApMem_Write_Reg	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:387:6:PSram_Ctrl_ApMem_Reset	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:407:6:PSram_Ctrl_Winbond_Reset	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:428:6:PSram_Ctrl_CK_Sel	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:454:9:PSram_Ctrl_Get_Timeout_Flag	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:474:6:PSram_Ctrl_Clear_Timout_Flag	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_psram.c:500:6:PSram_Ctrl_Debug_Timout	0	static

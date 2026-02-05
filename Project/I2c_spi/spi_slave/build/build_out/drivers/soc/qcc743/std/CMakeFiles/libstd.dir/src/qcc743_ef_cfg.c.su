@@ -1,0 +1,15 @@
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:261:107:qcc74x_efuse_print_number	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:255:10:qcc74x_ef_ctrl_get_common_trim_list	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:287:98:qcc74x_efuse_get_device_info	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:411:9:qcc74x_efuse_is_mac_address_slot_empty	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:443:5:qcc74x_efuse_write_mac_address_opt	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:503:5:qcc74x_efuse_read_mac_address_opt	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:394:5:qcc74x_efuse_get_chipid	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:554:7:qcc74x_efuse_get_adc_trim	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:581:10:qcc74x_efuse_get_adc_tsen_trim	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:595:6:qcc74x_efuse_read_secure_boot	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:604:5:qcc74x_efuse_enable_aes	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:617:5:qcc74x_efuse_rw_lock_aes_key	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:658:5:qcc74x_efuse_rw_lock_dbg_key	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:675:5:qcc74x_efuse_write_lock_pk_hash	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/src/qcc743_ef_cfg.c:690:5:qcc74x_efuse_write_lock_usb_pid_vid	0	static

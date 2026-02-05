@@ -1,0 +1,17 @@
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:176:13:Ring_Buffer_Write_Copy	16	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:411:13:Ring_Buffer_Read_Copy	16	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:63:6:Ring_Buffer_Init	0	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:90:6:Ring_Buffer_Reset	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:569:10:Ring_Buffer_Get_Length	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:353:10:Ring_Buffer_Read_Callback	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:429:10:Ring_Buffer_Read	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:443:10:Ring_Buffer_Read_Byte	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:486:10:Ring_Buffer_Peek	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:536:10:Ring_Buffer_Peek_Byte	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:606:10:Ring_Buffer_Get_Empty_Length	16	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:118:10:Ring_Buffer_Write_Callback	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:194:10:Ring_Buffer_Write	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:208:10:Ring_Buffer_Write_Byte	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:251:10:Ring_Buffer_Write_Force	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:619:25:Ring_Buffer_Get_Status	32	static
+/home/narendra/QCCSDK-QCC74x/components/utils/ring_buffer/ring_buffer.c:306:10:Ring_Buffer_Write_Byte_Force	32	static

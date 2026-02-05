@@ -1,0 +1,8 @@
+/usr/bin/linux_x86_64/riscv64-unknown-elf/include/stdio.h:220:5:putchar	16	static
+/usr/bin/linux_x86_64/riscv64-unknown-elf/include/stdio.h:221:5:puts	32	static
+/home/narendra/QCCSDK-QCC74x/components/libc/printf.c:51:5:putstring	0	static
+/usr/bin/linux_x86_64/riscv64-unknown-elf/include/stdio.h:200:5:printf	64	static
+/home/narendra/QCCSDK-QCC74x/components/libc/printf.c:132:6:qcc74x_hexdump	48	static
+/home/narendra/QCCSDK-QCC74x/components/libc/printf.c:158:6:qcc74x_dump	32	static
+/home/narendra/QCCSDK-QCC74x/components/libc/printf.c:173:6:qcc74x_regdump	0	static
+/home/narendra/QCCSDK-QCC74x/components/libc/printf.c:181:6:qcc74x_uart_set_console	0	static

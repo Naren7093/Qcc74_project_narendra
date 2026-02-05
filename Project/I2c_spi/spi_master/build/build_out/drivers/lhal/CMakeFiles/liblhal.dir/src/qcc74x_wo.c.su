@@ -1,0 +1,16 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:10:6:qcc74x_wo_pin_init	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:32:6:qcc74x_wo_init	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:101:6:qcc74x_wo_enable	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:116:6:qcc74x_wo_disable	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:131:10:qcc74x_wo_get_fifo_available_cnt	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:145:10:qcc74x_wo_push_fifo	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:171:6:qcc74x_wo_clear_fifo	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:186:6:qcc74x_wo_enable_dma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:201:6:qcc74x_wo_disable_dma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:216:10:qcc74x_wo_get_int_status	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:238:6:qcc74x_wo_int_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:261:6:qcc74x_wo_int_unmask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:284:6:qcc74x_wo_int_clear	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:306:6:qcc74x_wo_uart_init	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:338:6:qcc74x_wo_uart_putchar	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_wo.c:350:6:qcc74x_wo_uart_put	32	static

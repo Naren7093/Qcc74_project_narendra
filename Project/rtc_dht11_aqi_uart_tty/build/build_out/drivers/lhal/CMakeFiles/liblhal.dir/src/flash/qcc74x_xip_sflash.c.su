@@ -1,0 +1,12 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:54:96:qcc74x_xip_sflash_state_save	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:115:97:qcc74x_xip_sflash_state_restore	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:450:97:qcc74x_xip_sflash_read_via_cache_need_lock	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:480:98:qcc74x_xip_sflash_opt_enter	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:502:98:qcc74x_xip_sflash_opt_exit	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:171:97:qcc74x_xip_sflash_erase_need_lock	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:212:97:qcc74x_xip_sflash_write_need_lock	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:253:97:qcc74x_xip_sflash_read_need_lock	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:292:97:qcc74x_xip_sflash_get_jedecid_need_lock	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:332:97:qcc74x_xip_sflash_get_deviceid_need_lock	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:372:97:qcc74x_xip_sflash_get_uniqueid_need_lock	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/flash/qcc74x_xip_sflash.c:410:97:qcc74x_xip_sflash_clear_status_register_need_lock	48	static

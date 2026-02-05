@@ -1,0 +1,16 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:30:6:dma0_isr	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:74:6:qcc74x_dma_channel_init	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:211:5:qcc74x_dma_channel_lli_reload	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:399:6:qcc74x_dma_channel_lli_link_head	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:420:6:qcc74x_dma_channel_start	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:437:6:qcc74x_dma_channel_stop	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:454:5:qcc74x_dma_channel_isbusy	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:473:6:qcc74x_dma_channel_tcint_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:146:6:qcc74x_dma_channel_deinit	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:495:6:qcc74x_dma_channel_irq_attach	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:520:6:qcc74x_dma_channel_irq_detach	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:528:5:qcc74x_dma_channel_get_tcint_status	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:544:6:qcc74x_dma_channel_tcint_clear	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:553:5:qcc74x_rx_cycle_dma_init	64	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:600:6:qcc74x_rx_cycle_dma_process	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_dma.c:645:5:qcc74x_dma_feature_control	16	static

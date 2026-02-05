@@ -1,0 +1,10 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:129:12:clock_daysbeforemonth	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:325:15:__mktime.constprop	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:12:6:qcc74x_rtc_disable	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:29:6:qcc74x_rtc_set_time	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:86:10:qcc74x_rtc_get_time	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:346:10:qcc74x_rtc_get_delta_counter	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:360:10:qcc74x_rtc_get_delta_time_ms	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:372:6:qcc74x_rtc_set_utc_time	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:378:6:qcc74x_rtc_get_utc_time	80	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_rtc.c:388:10:qcc74x_rtc_get_utc_timestamp	16	static

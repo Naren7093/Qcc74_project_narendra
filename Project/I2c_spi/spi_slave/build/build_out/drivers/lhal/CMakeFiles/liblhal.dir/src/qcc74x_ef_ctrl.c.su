@@ -1,0 +1,13 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:232:120:qcc74x_ef_ctrl_program_efuse_r0.constprop	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:79:87:qcc74x_ef_ctrl_busy	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:146:96:qcc74x_ef_ctrl_switch_ahb_clk_r0	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:412:120:qcc74x_ef_ctrl_load_efuse_r0	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:567:88:qcc74x_ef_ctrl_autoload_done	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:599:88:qcc74x_ef_ctrl_set_para	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:646:89:qcc74x_ef_ctrl_write_direct	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:778:89:qcc74x_ef_ctrl_read_direct	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:873:89:qcc74x_ef_ctrl_read_common_trim	80	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:1077:93:qcc74x_ef_ctrl_is_all_bits_zero	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:1108:94:qcc74x_ef_ctrl_get_byte_zero_cnt	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:1135:93:qcc74x_ef_ctrl_get_trim_parity	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_ef_ctrl.c:971:89:qcc74x_ef_ctrl_write_common_trim	64	static

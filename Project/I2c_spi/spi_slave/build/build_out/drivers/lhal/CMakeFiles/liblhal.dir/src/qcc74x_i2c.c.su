@@ -1,0 +1,12 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:244:20:qcc74x_i2c_disable.isra	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:232:20:qcc74x_i2c_enable.isra	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:13:37:qcc74x_i2c_addr_config.isra	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:387:6:qcc74x_i2c_init	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:414:6:qcc74x_i2c_deinit	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:439:6:qcc74x_i2c_link_txdma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:458:6:qcc74x_i2c_link_rxdma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:477:5:qcc74x_i2c_transfer	80	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:541:6:qcc74x_i2c_int_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:559:6:qcc74x_i2c_int_clear	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:574:10:qcc74x_i2c_get_intstatus	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_i2c.c:586:5:qcc74x_i2c_feature_control	0	static

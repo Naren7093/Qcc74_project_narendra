@@ -1,0 +1,14 @@
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:55:6:kmem_init	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:83:7:kmalloc	32	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:99:7:pvPortMallocStack	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:113:6:kfree	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:120:6:vPortFreeStack	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:139:7:kcalloc	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:154:6:pmem_init	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:175:7:malloc	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:197:7:realloc	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:216:7:calloc	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:234:7:memalign	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:248:6:free	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:263:10:kfree_size	0	static
+/home/narendra/QCCSDK-QCC74x/components/mm/mem.c:268:10:pfree_size	0	static

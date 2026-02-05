@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/startup/irq_ctx.h
+
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/startup/riscv_fpu.S
+irq_ctx.h
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/startup/irq_ctx.h
+
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/startup/vector.S
+irq_ctx.h
+/home/narendra/QCCSDK-QCC74x/drivers/soc/qcc743/std/startup/irq_ctx.h
+

@@ -1,0 +1,5 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sec_trng.c:20:5:qcc74x_trng_read	32	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sec_trng.c:118:5:qcc74x_trng_readlen	64	static
+/usr/bin/linux_x86_64/riscv64-unknown-elf/include/stdlib.h:258:6:random	48	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sec_trng.c:165:6:qcc74x_group0_request_trng_access	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_sec_trng.c:186:6:qcc74x_group0_release_trng_access	0	static

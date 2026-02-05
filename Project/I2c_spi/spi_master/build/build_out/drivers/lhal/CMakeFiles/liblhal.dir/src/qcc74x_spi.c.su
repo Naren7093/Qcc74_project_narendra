@@ -1,0 +1,14 @@
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:11:6:qcc74x_spi_init	16	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:145:6:qcc74x_spi_deinit	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:159:6:qcc74x_spi_link_txdma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:178:6:qcc74x_spi_link_rxdma	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:198:89:qcc74x_spi_poll_send	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:267:84:qcc74x_spi_poll_exchange	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:438:6:qcc74x_spi_txint_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:456:6:qcc74x_spi_rxint_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:474:6:qcc74x_spi_tcint_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:492:6:qcc74x_spi_errint_mask	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:514:10:qcc74x_spi_get_intstatus	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:530:6:qcc74x_spi_int_clear	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:545:5:qcc74x_spi_isbusy	0	static
+/home/narendra/QCCSDK-QCC74x/drivers/lhal/src/qcc74x_spi.c:577:5:qcc74x_spi_feature_control	32	static

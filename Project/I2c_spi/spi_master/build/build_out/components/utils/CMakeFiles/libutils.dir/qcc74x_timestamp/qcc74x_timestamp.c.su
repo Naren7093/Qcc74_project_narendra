@@ -1,0 +1,2 @@
+/home/narendra/QCCSDK-QCC74x/components/utils/qcc74x_timestamp/qcc74x_timestamp.c:17:16:check_leap_year	0	static
+/home/narendra/QCCSDK-QCC74x/components/utils/qcc74x_timestamp/qcc74x_timestamp.c:58:6:qcc74x_timestamp_utc2time	16	static
